@@ -178,7 +178,7 @@ jobs:
       # only. The other workflows that use setup-anchor (native, quasar, pinocchio,
       # solana-asm) hit the same latent bug once their matrices run; migrate them the
       # same way once this is confirmed green.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
       - name: Install Solana CLI
