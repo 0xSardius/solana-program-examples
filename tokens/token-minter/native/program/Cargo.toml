@@ -7,7 +7,7 @@ edition = "2021"
 borsh.workspace = true
 borsh-derive.workspace = true
 solana-program.workspace = true
-solana-system-interface = { version = "2.0.0", features = ["bincode"] }
+solana-system-interface = { version = "3.1.0", features = ["bincode"] }
 spl-token-interface = "2.0.0"
 spl-associated-token-account-interface = "2.0.0"
 mpl-token-metadata = "5.1.1"
