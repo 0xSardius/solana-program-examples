@@ -62,7 +62,7 @@ jobs:
           - token-fundraiser
           - prop-amm
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - name: Run unit tests
         working-directory: finance/${{ matrix.program }}/kani-proofs
@@ -95,7 +95,7 @@ jobs:
           - token-fundraiser
           - prop-amm
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Run Kani
         uses: model-checking/kani-github-action@v1
         with:
