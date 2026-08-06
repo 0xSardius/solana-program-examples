@@ -1265,7 +1265,7 @@ dependencies = [
  "solana-native-token 3.0.0",
  "solana-program 4.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -1282,7 +1282,7 @@ dependencies = [
  "solana-keypair",
  "solana-native-token 3.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -2875,7 +2875,7 @@ dependencies = [
  "solana-native-token 3.0.0",
  "solana-program 4.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -2892,7 +2892,7 @@ dependencies = [
  "solana-native-token 3.0.0",
  "solana-program 4.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -2908,7 +2908,7 @@ dependencies = [
  "solana-keypair",
  "solana-native-token 3.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -3169,7 +3169,7 @@ dependencies = [
  "solana-keypair",
  "solana-native-token 3.0.0",
  "solana-pubkey 3.0.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-system-interface 2.0.0",
  "solana-transaction",
 ]
@@ -4106,7 +4106,7 @@ dependencies = [
  "solana-instruction 3.2.0",
  "solana-program-error 3.0.1",
  "solana-pubkey 4.1.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-sdk-ids 3.1.0",
  "solana-system-interface 3.1.0",
 ]
@@ -4815,7 +4815,7 @@ dependencies = [
  "solana-program-option 3.1.0",
  "solana-program-pack 3.1.0",
  "solana-pubkey 4.1.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-sdk-ids 3.1.0",
  "solana-secp256k1-recover 3.2.0",
  "solana-serde-varint 3.0.1",
@@ -5046,9 +5046,9 @@ dependencies = [
 
 [[package]]
 name = "solana-rent"
-version = "4.3.0"
+version = "4.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39f0d780bf8e8a1fe8b5b5fce1acad6b209485b86dec246e7523d5e4a8b7c7fc"
+checksum = "dc016b348926395ba01f8288cdf5da25fc30f5a0806028b32d5e5b3147b10bf9"
 dependencies = [
  "serde",
  "serde_derive",
@@ -5626,7 +5626,7 @@ dependencies = [
  "solana-program-error 3.0.1",
  "solana-program-memory 3.1.0",
  "solana-pubkey 4.1.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-sdk-ids 3.1.0",
  "solana-sdk-macro 3.0.1",
  "solana-slot-hashes 3.0.1",
@@ -5757,7 +5757,7 @@ dependencies = [
  "solana-instruction 3.2.0",
  "solana-instruction-error",
  "solana-pubkey 4.1.0",
- "solana-rent 4.3.0",
+ "solana-rent 4.4.0",
  "solana-sdk-ids 3.1.0",
  "solana-serde-varint 3.0.1",
  "solana-serialize-utils 3.1.1",
