@@ -168,7 +168,7 @@ jobs:
           key: cargo-${{ runner.os }}-${{ hashFiles('**/Cargo.toml', '**/Cargo.lock') }}
           restore-keys: |
             cargo-${{ runner.os }}-
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
       # Replaces heyAyushh/setup-anchor@v4.999. That action's version-detection step
       # runs `anchor --version | awk '{print $2}'` and writes the result straight to
       # $GITHUB_OUTPUT. `anchor --version` now prints more than one line, so the value
